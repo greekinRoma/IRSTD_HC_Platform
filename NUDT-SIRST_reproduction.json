@@ -1,0 +1,17 @@
+{
+  "dataset": "NUDT-SIRST",
+  "epoch": 207,
+  "images": 664,
+  "threshold": 0.5,
+  "pixacc_miou": [
+    0.9650362133979797,
+    0.9512288519111606
+  ],
+  "history_count": 664,
+  "history_pixacc_miou": [
+    0.9656718969345093,
+    0.9510939510939511
+  ],
+  "same_masks": 339,
+  "different_pixels": 1169
+}

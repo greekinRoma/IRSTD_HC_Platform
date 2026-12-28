@@ -1,0 +1,17 @@
+{
+  "dataset": "IRSTD-1K",
+  "epoch": 206,
+  "images": 201,
+  "threshold": 0.5,
+  "pixacc_miou": [
+    0.8374235033988953,
+    0.7210844086657985
+  ],
+  "history_count": 201,
+  "history_pixacc_miou": [
+    0.8036708831787109,
+    0.7008992805755395
+  ],
+  "same_masks": 18,
+  "different_pixels": 2709
+}
